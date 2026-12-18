@@ -1,19 +1,26 @@
 {
-  "restricted_versions": ["3.9"],
-  "music_mode_versions": ["3.9"],
-  "restricted_versions_codes": [39],
-  "music_mode_versions_codes": [39],
+  "restricted_versions": [
+    "3.9"
+  ],
+  "music_mode_versions": [
+    "3.9"
+  ],
+  "restricted_version_codes": [
+    39
+  ],
+  "music_mode_version_codes": [
+    39
+  ],
   "skip_onboarding": false,
   "skip_onboarding_version": "3.9",
-  "skip_onboarding_version_code": "39",
-
+  "skip_onboarding_version_code": 39,
   "popup_title": "Perbaikan",
   "popup_message": "Versi aplikasi Anda sedang dalam perbaikan, coba lagi dalam beberapa jam ke depan",
   "support_url": "https://example.com/support",
   "is_review_mode": true,
   "review_mode_version": "3.9",
-  "review_mode_version_code": "39",
-
+  "review_mode_version_code": 39,
+  "enable_share_link_processing": true,
   "primary_provider": "admob",
   "promoted_video_id": "",
   "promoted_video_show_search": false,
@@ -26,41 +33,39 @@
   "promoted_app_show_search": false,
   "promoted_app_show_music_queue": false,
   "promoted_app_show_video_player": false,
-
   "native_home_video_enabled": false,
+  "native_home_video_timer_ms": 15000,
   "native_video_search_enabled": false,
+  "native_video_search_timer_ms": 15000,
   "native_music_search_enabled": false,
+  "native_music_search_timer_ms": 15000,
   "native_video_player_enabled": true,
+  "native_video_player_timer_ms": 15000,
   "native_video_playlist_enabled": false,
-
+  "native_video_playlist_timer_ms": 15000,
   "rewarded_download_enabled": true,
   "rewarded_song_download_enabled": true,
   "rewarded_playlist_download_enabled": true,
-
   "admob_config": {
     "ads_enabled": true,
     "banner_enabled": true,
     "banner_collapsible_enabled": true,
     "banner_collapsible_position": "bottom",
-
     "app_open_id": "ca-app-pub-4186797500839415/6298253299",
     "interstitial_ad_id": "",
     "rewarded_ad_id": "",
     "rewarded_song_ad_id": "",
     "rewarded_playlist_ad_id": "",
-
     "native_video_id": "ca-app-pub-4186797500839415/5897304751",
-    "native_home_video_ad_unit_id": "ca-app-pub-1785703837279391/7433194428",
-    "native_video_search_ad_unit_id": "ca-app-pub-1785703837279391/4312207064",
+    "native_home_video_ad_unit_id": "ca-app-pub-4186797500839415/5897304751",
+    "native_video_search_ad_unit_id": "ca-app-pub-4186797500839415/5897304751",
     "native_video_player_ad_unit_id": "ca-app-pub-4186797500839415/5897304751",
     "native_video_player_ad_unit_id_1": "ca-app-pub-4186797500839415/5897304751",
-    "native_video_player_ad_unit_id_2": "ca-app-pub-1785703837279391/9372962057",
-    "native_video_playlist_ad_unit_id": "ca-app-pub-1785703837279391/4120635378",
-
+    "native_video_player_ad_unit_id_2": "ca-app-pub-4186797500839415/5897304751",
+    "native_video_playlist_ad_unit_id": "ca-app-pub-4186797500839415/5897304751",
     "banner_ad_unit_id": "ca-app-pub-4186797500839415/1217317008",
     "banner_ad_unit_id_1": "ca-app-pub-4186797500839415/1217317008",
-    "banner_ad_unit_id_2": "ca-app-pub-1785703837279391/9242854131",
-
+    "banner_ad_unit_id_2": "ca-app-pub-4186797500839415/1217317008",
     "banner_refresh_timer_ms": 30000,
     "banner_timer_ms": 15000,
     "interstitial_min_interval_ms": 120000,
@@ -68,15 +73,19 @@
     "native_admob_cooldown_ms": 15000,
     "native_admob_timer_ms": 15000,
     "native_timer_ms": 15000,
-
     "version_overrides": [
       {
         "min_version_code": 38,
-        "version_names": ["3.8"],
-        "version_codes": [38],
+        "version_names": [
+          "3.8"
+        ],
+        "version_codes": [
+          38
+        ],
         "ads_enabled": true,
         "banner_enabled": true,
         "banner_collapsible_enabled": true,
+        "banner_collapsible_position": "bottom",
         "native_home_video_enabled": true,
         "native_video_search_enabled": true,
         "native_music_search_enabled": true,
@@ -91,39 +100,39 @@
         "rewarded_song_ad_id": "",
         "rewarded_playlist_ad_id": "",
         "native_video_id": "ca-app-pub-4186797500839415/5897304751",
-        "native_home_video_ad_unit_id": "ca-app-pub-1785703837279391/7433194428",
-        "native_video_search_ad_unit_id": "ca-app-pub-1785703837279391/4312207064",
+        "native_home_video_ad_unit_id": "ca-app-pub-4186797500839415/5897304751",
+        "native_video_search_ad_unit_id": "ca-app-pub-4186797500839415/5897304751",
         "native_video_player_ad_unit_id": "ca-app-pub-4186797500839415/5897304751",
         "native_video_player_ad_unit_id_1": "ca-app-pub-4186797500839415/5897304751",
-        "native_video_player_ad_unit_id_2": "ca-app-pub-1785703837279391/9372962057",
-        "native_video_playlist_ad_unit_id": "ca-app-pub-1785703837279391/4120635378",
+        "native_video_player_ad_unit_id_2": "ca-app-pub-4186797500839415/5897304751",
+        "native_video_playlist_ad_unit_id": "ca-app-pub-4186797500839415/5897304751",
         "banner_ad_unit_id": "ca-app-pub-4186797500839415/1217317008",
         "banner_ad_unit_id_1": "ca-app-pub-4186797500839415/1217317008",
-        "banner_ad_unit_id_2": "ca-app-pub-1785703837279391/9242854131"
+        "banner_ad_unit_id_2": "ca-app-pub-4186797500839415/1217317008"
       },
       {
         "max_version_code": 37,
         "ads_enabled": true,
         "banner_enabled": true,
         "banner_collapsible_enabled": true,
+        "banner_collapsible_position": "bottom",
         "native_video_player_enabled": true,
         "app_open_id": "ca-app-pub-4186797500839415/6298253299",
         "interstitial_ad_id": "",
         "rewarded_ad_id": "",
         "native_video_id": "ca-app-pub-4186797500839415/5897304751",
-        "native_home_video_ad_unit_id": "ca-app-pub-1785703837279391/7433194428",
-        "native_video_search_ad_unit_id": "ca-app-pub-1785703837279391/4312207064",
+        "native_home_video_ad_unit_id": "ca-app-pub-4186797500839415/5897304751",
+        "native_video_search_ad_unit_id": "ca-app-pub-4186797500839415/5897304751",
         "native_video_player_ad_unit_id": "ca-app-pub-4186797500839415/5897304751",
         "native_video_player_ad_unit_id_1": "ca-app-pub-4186797500839415/5897304751",
-        "native_video_player_ad_unit_id_2": "ca-app-pub-1785703837279391/9372962057",
-        "native_video_playlist_ad_unit_id": "ca-app-pub-1785703837279391/4120635378",
+        "native_video_player_ad_unit_id_2": "ca-app-pub-4186797500839415/5897304751",
+        "native_video_playlist_ad_unit_id": "ca-app-pub-4186797500839415/5897304751",
         "banner_ad_unit_id": "ca-app-pub-4186797500839415/1217317008",
         "banner_ad_unit_id_1": "ca-app-pub-4186797500839415/1217317008",
-        "banner_ad_unit_id_2": "ca-app-pub-1785703837279391/9242854131"
+        "banner_ad_unit_id_2": "ca-app-pub-4186797500839415/1217317008"
       }
     ]
   },
-
   "pangle_config": {
     "ads_enabled": false,
     "app_id": "8890622",
@@ -132,11 +141,9 @@
     "native_id": "983611141",
     "banner_id": ""
   },
-
   "keys": [
-    "AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8"
+    "MASUKKAN_KEMBALI_YOUTUBE_API_KEY_ANDA_DARI_CONFIG_LAMA"
   ],
-
   "update_enabled": false,
   "force_update": false,
   "latest_version_name": "3.8",
