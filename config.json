@@ -49,7 +49,7 @@
   "admob_config": {
     "ads_enabled": true,
     "banner_enabled": true,
-    "banner_collapsible_enabled": true,
+    "banner_collapsible_enabled": false,
     "banner_collapsible_position": "bottom",
     "app_open_id": "ca-app-pub-4186797500839415/6298253299",
     "interstitial_ad_id": "",
