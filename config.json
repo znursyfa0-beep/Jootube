@@ -1,25 +1,25 @@
 {
   "restricted_versions": [
-    "3.9"
+    "4.0"
   ],
   "music_mode_versions": [
-    "3.9"
+    "4.0"
   ],
   "restricted_version_codes": [
-    39
+    40
   ],
   "music_mode_version_codes": [
-    39
+    40
   ],
   "skip_onboarding": false,
-  "skip_onboarding_version": "3.9",
-  "skip_onboarding_version_code": 39,
+  "skip_onboarding_version": "4.0",
+  "skip_onboarding_version_code": 40,
   "popup_title": "Perbaikan",
   "popup_message": "Versi aplikasi Anda sedang dalam perbaikan, coba lagi dalam beberapa jam ke depan",
   "support_url": "https://example.com/support",
   "is_review_mode": false,
-  "review_mode_version": "3.9",
-  "review_mode_version_code": 39,
+  "review_mode_version": "4.0",
+  "review_mode_version_code": 40,
   "enable_share_link_processing": false,
   "primary_provider": "admob",
   "promoted_video_id": "",
